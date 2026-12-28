@@ -1,7 +1,3 @@
-                             
-                                                                             
-                                                                                            
-                                                                           
 (function () {
   var doc = document.documentElement;
   var body = document.body;
@@ -215,7 +211,7 @@
   var keplerFallback = kepler.querySelector('.kepler-fallback');
   var keplerClose = kepler.querySelector('.kepler-close');
   var keplerHost = window.location.hostname;
-  var keplerProductionHost = window.location.protocol === 'https:' && (keplerHost === 'manex-inc.github.io' || keplerHost === 'manex-inc.is-a.dev' || keplerHost === 'manextech.s.gy' || keplerHost === 'manex.s.gy');
+  var keplerProductionHost = window.location.protocol === 'https:' && (keplerHost === 'manex-inc.github.io' || keplerHost === 'manex-inc.is-a.dev' || keplerHost === 'manex-labs.is-a.dev' || keplerHost === 'manextech.s.gy' || keplerHost === 'manex.s.gy');
   var keplerLocalHost = window.location.protocol === 'http:' && (keplerHost === 'localhost' || keplerHost === '127.0.0.1');
   var keplerFilePreview = window.location.protocol === 'file:';
   var keplerCanEmbed = keplerProductionHost || keplerLocalHost || keplerFilePreview;
